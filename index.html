@@ -1,222 +1,59 @@
 <!DOCTYPE html>
 <html>
     <head>
-        <title>CV | Roni Vainio</title>
+        <title>Portfolio | Roni Vainio</title>
         <meta charset = "UTF-8">
-        <link rel="stylesheet" href="https://maxcdn.bootstrapcdn.com/bootstrap/4.0.0/css/bootstrap.min.css" integrity="sha384-Gn5384xqQ1aoWXA+058RXPxPg6fy4IWvTNh0E263XmFcJlSAwiGgFAW/dAiS6JXm" crossorigin="anonymous">
-        <script src="https://code.jquery.com/jquery-3.2.1.min.js"></script>
-        <script src="https://cdnjs.cloudflare.com/ajax/libs/popper.js/1.12.9/umd/popper.min.js" integrity="sha384-ApNbgh9B+Y1QKtv3Rn7W3mgPxhU9K/ScQsAP7hUibX39j7fakFPskvXusvfa0b4Q" crossorigin="anonymous"></script>
-        <script src="https://maxcdn.bootstrapcdn.com/bootstrap/4.0.0/js/bootstrap.min.js" integrity="sha384-JZR6Spejh4U02d8jOt6vLEHfe/JQGiRRSQQxSfFWpi1MquVdAyjUar5+76PVCmYl" crossorigin="anonymous"></script>
         <link rel="stylesheet" type="text/css" href="./style/style.css">
     </head>
     <body>
-        <nav class="navbar navbar-expand-lg navbar-light bg-light">
-            <a class="navbar-brand" href="#"></a>
-            <button class="navbar-toggler" type="button" data-toggle="collapse" data-target="#navbarSupportedContent" aria-controls="navbarSupportedContent" aria-expanded="false" aria-label="Toggle navigation">
-              <span class="navbar-toggler-icon"></span>
-            </button>
-          
-            <div class="collapse navbar-collapse" id="navbarSupportedContent">
-              <ul class="navbar-nav mr-auto">
-                <li class="nav-item">
-                  <a class="nav-link" href="#skills">Skills</a>
-                </li>
-                <li class="nav-item dropdown">
-                  <a class="nav-link dropdown-toggle" href="#" id="navbarDropdown" role="button" data-toggle="dropdown" aria-haspopup="true" aria-expanded="false">
-                    Vocational school years
-                  </a>
-                  <div class="dropdown-menu" aria-labelledby="navbarDropdown">
-                    <a class="dropdown-item" href="#first">First year</a>
-                    <a class="dropdown-item" href="#second">Second year</a>
-                    <a class="dropdown-item" href="#third">Third year</a>
-                  </div>
-                </li>
-                <li class="nav-item">
-                  <a class="nav-link" href="#freetime">Free time</a>
-                </li>
-              </ul>
+        <main>
+          <div id="header">
+            <div>
+              <h2>My works & skills</h2>
+              <h1>Roni Vainio</h1>
+              <span><i>Last update was: 06.10.2025</i></span> <!-- this could be made automatic -->
             </div>
-          </nav>
-        <div class="main">
-            <h1>My works</h1>
-            <h2>Roni Vainio</h2>
-            
-            <hr>
-            <p><i>Last Update was 28.1.2025 | Some links have broken</i></p>
+          </div>
 
-            <hr>
-            <h2 id="skills">Skills</h2>
-            <div class="taidot">
-                <div class="taito">
-                    <h4>PHP</h4>
-                    <hr>
-                    <p>2 Years</p>
-                    <p>Medium</p>
+          <section id="nav">
+            <h3>What would you want to see?</h3>
+
+            <div id="nav_selection">
+              <a href="#projects">Projects</a>
+              <a href="#skills">Skills</a>
+            </div>
+          </section>
+
+          <section id="projects"> <!-- select type of project to see what i have done with it -->
+            <h3>Projects</h3>
+            <div id="project_selection">
+              <a class="selected_type">Best</a>
+              <a>Website</a>
+              <a>Games</a>
+            </div>
+
+            <div id="chosen_projects">
+              <a href="" class="project">
+                <img src="images/fanikauppa.png" width="300px" loading="lazy" />
+                <div>
+                  <h4>Fan store</h4>
+                  <span>Made with React. <br>Doesn't have backend or database.</span>
                 </div>
-
-                <div class="taito">
-                    <h4>CSS</h4>
-                    <hr>
-                    <p>3 years</p>
-                    <p>Medium</p>
+              </a>
+              <a href="" class="project">
+                <img src="images/fanikauppa.png" width="300px" loading="lazy" />
+                <div>
+                  <h4>Fan store</h4>
+                  <span>Made with React. <br>Doesn't have backend or database.</span>
                 </div>
-
-                <div class="taito">
-                    <h4>WordPress</h4>
-                    <hr>
-                    <p>1 year</p>
-                    <p>Medium</p>
-                </div>
-
-                <div class="taito">
-                    <h4>JavaScript</h4>
-                    <hr>
-                    <p>3 years</p>
-                    <p>Medium</p>
-                </div>
-
-                <div class="taito">
-                  <h4>React</h4>
-                  <hr>
-                  <p>1,5 year</p>
-                  <p>Medium</p>
-                </div>
+              </a>
             </div>
+          </section>
 
-            <div class="taidot">
-              <div class="taito">
-                  <h4>Unity</h4>
-                  <hr>
-                  <p>1 years</p>
-                  <p>Medium</p>
-              </div>
+          <section id="skills"><!-- show skills in categorised order -->
+            <h3>Skills</h3>
 
-              <div class="taito">
-                  <h4>C#</h4>
-                  <hr>
-                  <p>1 years</p>
-                  <p>Medium</p>
-              </div>
-              
-              <div class="taito">
-                <h4>C++</h4>
-                <hr>
-                <p>0.5 years</p>
-                <p>Basics</p>
-              </div>
-
-              <div class="taito">
-                <h4>Python</h4>
-                <hr>
-                <p>0.5 years</p>
-                <p>Basics</p>
-              </div>
-
-              <div class="taito">
-                <h4>Java</h4>
-                <hr>
-                <p>Little bit</p>
-                <p>...</p>
-              </div>
-            </div>
-
-            <hr>
-            <h2 id="first">First year | 2020-2021 </h2><!-- First year -->
-            <div class="row">
-              <div class="column">
-                <div class="content"><a href="./vanhat/Taitaja2020/hauska.html">
-                  <img src="./images/kellot_soi.png" style="width:100%">
-                  <h3>First school project</h3>
-                  <p>Not Responsive...</p>
-                </a></div>
-              </div>
-              <div class="column">
-                <div class="content"><a href="./vanhat/harj2.html">
-                  <img src="./images/ravintola_oula.png" style="width:100%">
-                  <h3>Restaurant page</h3>
-                  <p>Doesn't save reservations. <br>Doesn't actually exist. <br>Not Responsive...</p>
-                </a></div>
-              </div>
-              <div class="column">
-                <div class="content"><a href="http://lanprojekti.ronvai20.treok.io">
-                  <img src="./images/lanprojekti.png" style="width:100%">
-                  <h3>Lan project</h3>
-                  <p>Group project made with PHP | Page doesnt work anymore!</p>
-                </a></div>
-              </div>
-              <div class="column">
-              </div>
-            </div>
-            
-            <hr>
-            <h2 id="second">Second year | 2021-2022 </h2><!-- Second year -->
-            <div class="row">
-              <div class="column">
-                <div class="content"><a href="./fanikauppa">
-                    <img src="./images/fanikauppa.png" style="width:100%">
-                    <h3>Fan store</h3>
-                    <p>Made with React. <br>Doesn't have backend or database.</p>
-                  </a></div>
-              </div>
-              <div class="column">
-              </div>
-              <div class="column">
-              </div>
-              <div class="column">
-              </div>
-            </div>
-
-            <hr>
-            <h2 id="third">Third year | 2022-2023 </h2><!-- third year -->
-            <div class="row">
-              <div class="column">
-                <div class="content"><a href="https://play.unity.com/mg/other/testi-z1q">
-                    <img src="./images/roguelike-2D-8.12.2022.png" style="width:100%">
-                    <h3>Prototype game v1</h3>
-                    <p>2D Roguelike game made with Unity... <br>Version 1</p>
-                  </a></div>
-              </div>
-              <div class="column">
-                <div class="content"><a href="https://play.unity.com/mg/other/2d-roguelike-prototype-2">
-                    <img src="./images/roguelike-2D-v2.png" style="width:100%">
-                    <h3>Prototype game v2</h3>
-                    <p>2D Roguelike game made with Unity... <br>Version 2</p>
-                  </a></div>
-              </div>
-              <div class="column">
-              </div>
-              <div class="column">
-              </div>
-            </div>
-
-            <hr>
-            <h2 id="freetime">Free time projects</h2><!-- Free time -->
-            <div class="row">
-
-              <div class="column">
-                <div class="content"><a href="./deadlock-shop">
-                  <img src="./images/deadlock_store.png" style="width:100%">
-                  <h3>Game store</h3>
-                  <p>
-                    I made a HTML, CSS and JavaScript project.
-                    Idea was to replicate the store from deadlock.
-                    Made with 2 of my friends.
-                    Not responsive | Not finished
-                  </p>
-                </a></div>
-              </div>
-
-              <div class="column">
-              </div>
-
-              <div class="column">
-              </div>
-
-              <div class="column">
-              </div>
-
-            </div>
-            
-            <!-- END MAIN -->
-            </div>
+          </section>
+        </main>
     </body>
+</html>
