@@ -7,20 +7,33 @@
     </head>
     <body>
         <main>
-          <div id="header">
-            <div>
-              <h2>My works & skills</h2>
-              <h1>Roni Vainio</h1>
-              <span><i>Last update was: 06.10.2025</i></span> <!-- this could be made automatic -->
+          <section id="intro">
+            <div id="header">
+              <div>
+                <h2>My works & skills</h2>
+                <h1>Roni Vainio</h1>
+                <span><i>Last update was: 06.10.2025</i></span> <!-- this could be made automatic -->
+              </div>
             </div>
-          </div>
 
-          <section id="nav">
-            <h3>What would you want to see?</h3>
+            <div id="nav">
+              <h3>What would you want to see?</h3>
 
-            <div id="nav_selection">
-              <a href="#projects">Projects</a>
-              <a href="#skills">Skills</a>
+              <div id="nav_selection">
+                <a href="#about_me">About me</a>
+                <a href="#projects">Projects</a>
+                <a href="#skills">Skills</a>
+              </div>
+            </div>
+          </section>
+
+          <section id="about_me">
+            <div>
+              <h3>About me</h3>
+              <span>
+                Currently Im a student at TAMK (Tampere University of Applied Sciences) 
+                <br>I am interested in learning many coding languages but I am most comfortable with JavaScript (ReactJS)
+              </span>
             </div>
           </section>
 
@@ -34,14 +47,14 @@
 
             <div id="chosen_projects">
               <a href="" class="project">
-                <img src="images/fanikauppa.png" width="300px" loading="lazy" />
+                <img src="images/fanikauppa.png" loading="lazy" />
                 <div>
                   <h4>Fan store</h4>
                   <span>Made with React. <br>Doesn't have backend or database.</span>
                 </div>
               </a>
               <a href="" class="project">
-                <img src="images/fanikauppa.png" width="300px" loading="lazy" />
+                <img src="images/fanikauppa.png" loading="lazy" />
                 <div>
                   <h4>Fan store</h4>
                   <span>Made with React. <br>Doesn't have backend or database.</span>
@@ -56,4 +69,6 @@
           </section>
         </main>
     </body>
+
+    <script src="js/scripts.js"></script>
 </html>
