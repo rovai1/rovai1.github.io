@@ -1,222 +1,210 @@
 <!DOCTYPE html>
 <html>
     <head>
-        <title>CV | Roni Vainio</title>
+        <title>Portfolio | Roni Vainio</title>
         <meta charset = "UTF-8">
-        <link rel="stylesheet" href="https://maxcdn.bootstrapcdn.com/bootstrap/4.0.0/css/bootstrap.min.css" integrity="sha384-Gn5384xqQ1aoWXA+058RXPxPg6fy4IWvTNh0E263XmFcJlSAwiGgFAW/dAiS6JXm" crossorigin="anonymous">
-        <script src="https://code.jquery.com/jquery-3.2.1.min.js"></script>
-        <script src="https://cdnjs.cloudflare.com/ajax/libs/popper.js/1.12.9/umd/popper.min.js" integrity="sha384-ApNbgh9B+Y1QKtv3Rn7W3mgPxhU9K/ScQsAP7hUibX39j7fakFPskvXusvfa0b4Q" crossorigin="anonymous"></script>
-        <script src="https://maxcdn.bootstrapcdn.com/bootstrap/4.0.0/js/bootstrap.min.js" integrity="sha384-JZR6Spejh4U02d8jOt6vLEHfe/JQGiRRSQQxSfFWpi1MquVdAyjUar5+76PVCmYl" crossorigin="anonymous"></script>
+        <meta name="viewport" content="width=device-width, initial-scale=1">
         <link rel="stylesheet" type="text/css" href="./style/style.css">
     </head>
     <body>
-        <nav class="navbar navbar-expand-lg navbar-light bg-light">
-            <a class="navbar-brand" href="#"></a>
-            <button class="navbar-toggler" type="button" data-toggle="collapse" data-target="#navbarSupportedContent" aria-controls="navbarSupportedContent" aria-expanded="false" aria-label="Toggle navigation">
-              <span class="navbar-toggler-icon"></span>
-            </button>
-          
-            <div class="collapse navbar-collapse" id="navbarSupportedContent">
-              <ul class="navbar-nav mr-auto">
-                <li class="nav-item">
-                  <a class="nav-link" href="#skills">Skills</a>
-                </li>
-                <li class="nav-item dropdown">
-                  <a class="nav-link dropdown-toggle" href="#" id="navbarDropdown" role="button" data-toggle="dropdown" aria-haspopup="true" aria-expanded="false">
-                    Vocational school years
-                  </a>
-                  <div class="dropdown-menu" aria-labelledby="navbarDropdown">
-                    <a class="dropdown-item" href="#first">First year</a>
-                    <a class="dropdown-item" href="#second">Second year</a>
-                    <a class="dropdown-item" href="#third">Third year</a>
+        <div id="navigation">
+          <div>
+            <span>Currently: <b id="current-location">Student at TAMK</b></span>
+          </div>
+          <div id="links">
+            <a href="#about_me">About me</a>
+            <a href="#projects">Projects</a>
+            <a href="#skills">Skills</a>
+            <a href="#contact">Contact</a>
+          </div>
+        </div>
+        <main>
+          <section id="intro">
+            <div id="header">
+              <div id="introduction">
+                <h2>Hi my name is</h2>
+                <h1>Roni Vainio</h1>
+                <span>Software engineering student & Gamer</span>
+              </div>
+              <div id="links-introduction">
+                <div id="skills-introduction">
+                  <div class="skill-orb">React</div>
+                  <div class="skill-orb">JavaScript</div>
+                  <div class="skill-orb">HTML & CSS</div>
+                  <div class="skill-orb">Python</div>
+                  <div class="skill-orb">C++</div>
+                </div>
+                <div id="fast-buttons">
+                  <a href="#projects" class="button primary-button">Check my projects</a>
+                  <a href="#contact" class="button secondary-button">Contact me</a>
+                </div>
+              </div>
+              <div id="check-below">There is more below</div>
+            </div>
+          </section>
+
+          <section id="about_me">
+            <h3>About me</h3>
+            <div id="text-and-info">
+              <span>
+                Currently I am a student at <b>TAMK</b> (Tampere University of Applied Sciences). I am interested in learning many coding languages but I am most comfortable with <b>JavaScript and ReactJS</b>.
+                <br><br>
+                My first Internship was at <b>Kodarit</b> (Koodikaverit Oy). There I made a 2D unity game with another intern. Next summer after that I went to my first software development summer job. 
+                At <b>Hakulinen Consulting Oy</b> I continued a previously started Angular project.
+                <br><br>
+                During my first time at <b>Vincit</b> I was using <b>React and TypeScript</b>. The second time at Vincit I was using <b>Python</b> and was part of integration team.
+                <br><br>
+                After that I have just been working on my studies at Tamk. 
+              </span>
+              <div id="info">
+                <div>
+                  <span class="head">Location</span>
+                  <span class="ans">Tampere, Finland</span>
+                </div>
+                <div>
+                  <span class="head">Studies</span>
+                  <span class="ans">(Aug 2023 - <b>On going</b>) <b>Tamk</b><br>- Bachelor of Engineering, Information technology, Software developer</span>
+                  <span class="ans">(Aug 2020 - May 2023) <b>Tredu</b><br>- Information technology, Software Developer<br>- Matriculation examination</span>
+                </div>
+                <div>
+                  <span class="head">Experience</span>
+                  <span class="ans">(May 2024 - Aug 2024) <b>Vincit</b><br>- Trainee (Python)</span>
+                  <span class="ans">(Feb 2023 - May 2023) <b>Vincit</b><br>- Trainee (React)</span>
+                  <span class="ans">(Jun 2022 - Jul 2022) <b>Hakulinen Consulting Oy</b><br>- Summer Job (Angular)</span>
+                  <span class="ans">(Oct 2021 - Dec 2021) <b>Kodarit</b><br>- Internship (Unity)</span>
+                </div>
+              </div>
+            </div>
+          </section>
+
+          <section id="projects"> <!-- select type of project to see what i have done with it -->
+            <h3>Projects</h3>
+            <div id="project_selection">
+              <button class="selected_type" data-filter="best">Featured</button>
+              <button data-filter="web">Web</button>
+              <button data-filter="games">Games</button>
+            </div>
+
+            <div id="chosen_projects">
+              <a href="https://rovai1.github.io/deadlock-shop/" class="project" data-category="best web" data-best-order="1">
+                <img src="images/deadlock_store.png" loading="lazy" />
+                <div>
+                  <h5>Free time project & Web</h5>
+                  <h4>Game store</h4>
+                  <span>
+                    Old recreation of the in-game shop from Valve's MOBA game <i>Deadlock</i>, built with 2 friends. Unfinished and outdated.
+                  </span>
+                  <div class="uses-list">
+                    <span>HTML+JS</span>
+                    <span>CSS</span>
+                    <span>Group idea</span>
                   </div>
-                </li>
-                <li class="nav-item">
-                  <a class="nav-link" href="#freetime">Free time</a>
-                </li>
-              </ul>
-            </div>
-          </nav>
-        <div class="main">
-            <h1>My works</h1>
-            <h2>Roni Vainio</h2>
-            
-            <hr>
-            <p><i>Last Update was 28.1.2025 | Some links have broken</i></p>
-
-            <hr>
-            <h2 id="skills">Skills</h2>
-            <div class="taidot">
-                <div class="taito">
-                    <h4>PHP</h4>
-                    <hr>
-                    <p>2 Years</p>
-                    <p>Medium</p>
                 </div>
-
-                <div class="taito">
-                    <h4>CSS</h4>
-                    <hr>
-                    <p>3 years</p>
-                    <p>Medium</p>
+              </a>
+              <a href="https://rovai1.github.io/fanikauppa/" class="project" data-category="best web" data-best-order="2">
+                <img src="images/fanikauppa.png" loading="lazy" />
+                <div>
+                  <h5>Vocational school & Web | 2021-2022</h5>
+                  <h4>Fan store</h4>
+                  <span>
+                    Single-page React app with no backend or database.
+                  </span>
+                  <div class="uses-list">
+                    <span>React</span>
+                    <span>JavaScript</span>
+                    <span>CSS</span>
+                  </div>
                 </div>
-
-                <div class="taito">
-                    <h4>WordPress</h4>
-                    <hr>
-                    <p>1 year</p>
-                    <p>Medium</p>
+              </a>
+              <a class="project" data-category="web">
+                <img src="images/lanprojekti.png" loading="lazy" />
+                <div>
+                  <h5>Vocational school & Web | 2020-2021</h5>
+                  <h4>LAN project</h4>
+                  <span>
+                    Group project: a site for the made-up LAN event Tredulan '21, with tournaments, seat booking and an admin view. The page doesn't work anymore.
+                  </span>
+                  <div class="uses-list">
+                    <span>PHP</span>
+                    <span>HTML+CSS</span>
+                    <span>Group project</span>
+                  </div>
                 </div>
-
-                <div class="taito">
-                    <h4>JavaScript</h4>
-                    <hr>
-                    <p>3 years</p>
-                    <p>Medium</p>
+              </a>
+              <a href="vanhat/Taitaja2020/hauska.html" class="project" data-category="web">
+                <img src="images/kellot_soi.png" loading="lazy" />
+                <div>
+                  <h5>Vocational school & Web | 2020-2021</h5>
+                  <h4>First school project</h4>
+                  <span>
+                    My first school web project: a front page for the made-up school "Kellot soi, vai soiko?". Not responsive.
+                  </span>
+                  <div class="uses-list">
+                    <span>HTML</span>
+                    <span>CSS</span>
+                  </div>
                 </div>
-
-                <div class="taito">
-                  <h4>React</h4>
-                  <hr>
-                  <p>1,5 year</p>
-                  <p>Medium</p>
+              </a>
+              <a href="vanhat/harj2.html" class="project" data-category="web">
+                <img src="images/ravintola_oula.png" loading="lazy" />
+                <div>
+                  <h5>Vocational school & Web | 2020-2021</h5>
+                  <h4>Restaurant page</h4>
+                  <span>
+                    Website for the made-up restaurant Ravintola Oula, with a lunch menu and opening hours. Reservations aren't saved and the page isn't responsive.
+                  </span>
+                  <div class="uses-list">
+                    <span>HTML</span>
+                    <span>CSS</span>
+                  </div>
                 </div>
+              </a>
+              <a href="https://play.unity.com/mg/other/2d-roguelike-prototype-2" rel="noopener" class="project" data-category="best games" data-best-order="3">
+                <img src="images/roguelike-2D-v2.png" loading="lazy" />
+                <div>
+                  <h5>Vocational school & Game | 2022-2023</h5>
+                  <h4>2D Roguelike game prototype</h4>
+                  <span>
+                    A 2D roguelike prototype made in Vocational school with Unity. Playable version should be available for browser.
+                  </span>
+                  <div class="uses-list">
+                    <span>Unity</span>
+                    <span>C#</span>
+                    <span>2D</span>
+                  </div>
+                </div>
+              </a>
             </div>
+            <span id="more-projects">// More projects are coming! Multiple Work in progress</span>
+          </section>
 
-            <div class="taidot">
-              <div class="taito">
-                  <h4>Unity</h4>
-                  <hr>
-                  <p>1 years</p>
-                  <p>Medium</p>
-              </div>
+          <section id="skills"><!-- show skills in categorised order -->
+            <h3>Skills</h3>
+            <span id="skill-tree-hint">Hover an orb to see more</span>
+            <!-- filled in by js/scripts.js from the skillTree list -->
+            <div id="skill-tree"></div>
+          </section>
 
-              <div class="taito">
-                  <h4>C#</h4>
-                  <hr>
-                  <p>1 years</p>
-                  <p>Medium</p>
-              </div>
-              
-              <div class="taito">
-                <h4>C++</h4>
-                <hr>
-                <p>0.5 years</p>
-                <p>Basics</p>
-              </div>
+          <section id="contact">
+            <h3>Contact</h3>
+            <div id="contact-box">
+              <h4>Looking for an intern, or junior developer? Come talk.</h4>
+              <div id="contact-options">
+                <a href="https://github.com/rovai1" target="_blank" rel="noopener" class="button primary-button">github</a>
 
-              <div class="taito">
-                <h4>Python</h4>
-                <hr>
-                <p>0.5 years</p>
-                <p>Basics</p>
-              </div>
-
-              <div class="taito">
-                <h4>Java</h4>
-                <hr>
-                <p>Little bit</p>
-                <p>...</p>
-              </div>
-            </div>
-
-            <hr>
-            <h2 id="first">First year | 2020-2021 </h2><!-- First year -->
-            <div class="row">
-              <div class="column">
-                <div class="content"><a href="./vanhat/Taitaja2020/hauska.html">
-                  <img src="./images/kellot_soi.png" style="width:100%">
-                  <h3>First school project</h3>
-                  <p>Not Responsive...</p>
-                </a></div>
-              </div>
-              <div class="column">
-                <div class="content"><a href="./vanhat/harj2.html">
-                  <img src="./images/ravintola_oula.png" style="width:100%">
-                  <h3>Restaurant page</h3>
-                  <p>Doesn't save reservations. <br>Doesn't actually exist. <br>Not Responsive...</p>
-                </a></div>
-              </div>
-              <div class="column">
-                <div class="content"><a href="http://lanprojekti.ronvai20.treok.io">
-                  <img src="./images/lanprojekti.png" style="width:100%">
-                  <h3>Lan project</h3>
-                  <p>Group project made with PHP | Page doesnt work anymore!</p>
-                </a></div>
-              </div>
-              <div class="column">
+                <a href="https://www.linkedin.com/in/roni-vainio/" target="_blank" rel="noopener" class="button secondary-button">linkedin</a>
+                <!-- hidden for now
+                <a href="mailto:" class="button secondary-button">email</a>
+                -->
               </div>
             </div>
-            
-            <hr>
-            <h2 id="second">Second year | 2021-2022 </h2><!-- Second year -->
-            <div class="row">
-              <div class="column">
-                <div class="content"><a href="./fanikauppa">
-                    <img src="./images/fanikauppa.png" style="width:100%">
-                    <h3>Fan store</h3>
-                    <p>Made with React. <br>Doesn't have backend or database.</p>
-                  </a></div>
-              </div>
-              <div class="column">
-              </div>
-              <div class="column">
-              </div>
-              <div class="column">
-              </div>
-            </div>
-
-            <hr>
-            <h2 id="third">Third year | 2022-2023 </h2><!-- third year -->
-            <div class="row">
-              <div class="column">
-                <div class="content"><a href="https://play.unity.com/mg/other/testi-z1q">
-                    <img src="./images/roguelike-2D-8.12.2022.png" style="width:100%">
-                    <h3>Prototype game v1</h3>
-                    <p>2D Roguelike game made with Unity... <br>Version 1</p>
-                  </a></div>
-              </div>
-              <div class="column">
-                <div class="content"><a href="https://play.unity.com/mg/other/2d-roguelike-prototype-2">
-                    <img src="./images/roguelike-2D-v2.png" style="width:100%">
-                    <h3>Prototype game v2</h3>
-                    <p>2D Roguelike game made with Unity... <br>Version 2</p>
-                  </a></div>
-              </div>
-              <div class="column">
-              </div>
-              <div class="column">
-              </div>
-            </div>
-
-            <hr>
-            <h2 id="freetime">Free time projects</h2><!-- Free time -->
-            <div class="row">
-
-              <div class="column">
-                <div class="content"><a href="./deadlock-shop">
-                  <img src="./images/deadlock_store.png" style="width:100%">
-                  <h3>Game store</h3>
-                  <p>
-                    I made a HTML, CSS and JavaScript project.
-                    Idea was to replicate the store from deadlock.
-                    Made with 2 of my friends.
-                    Not responsive | Not finished
-                  </p>
-                </a></div>
-              </div>
-
-              <div class="column">
-              </div>
-
-              <div class="column">
-              </div>
-
-              <div class="column">
-              </div>
-
-            </div>
-            
-            <!-- END MAIN -->
-            </div>
+          </section>
+        </main>
+        <footer>
+          <span>© 2026 Roni Vainio</span>
+          <span id="updated-text">last updated 16.12.2026</span>
+        </footer>
     </body>
+
+    <script src="js/scripts.js"></script>
+</html>
